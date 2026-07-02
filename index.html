@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="style.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cruds</title>
+  </head>
+  <body>
+    <div class="crudsbox" id="crudsbox">
+      <header>
+        <h1>SBN Workshp For Alometal CRUDS</h1>
+        <p>By Aly Mohammed Shaban</p>
+      </header>
+      <div class="cu-box">
+        <input type="text" id="PName" placeholder="Product Name" required />
+        <div class="PPD">
+          <input
+            onkeyup="getTotal()"
+            type="number"
+            id="PPrice"
+            placeholder="Product Price "
+            required
+          />
+          <input
+            onkeyup="getTotal()"
+            type="number"
+            id="PTAX"
+            placeholder="Product TAX %"
+            min="0"
+            max="100"
+            required
+          />
+          <input
+            onkeyup="getTotal()"
+            type="number"
+            id="PAds"
+            placeholder="Product Ads %"
+            min="0"
+            max="100"
+            required
+          />
+          <input
+            onkeyup="getTotal()"
+            type="number"
+            id="PDiscount"
+            placeholder="Product Discount %"
+            min="0"
+            max="100"
+            required
+          />
+          <small id="total">Total : 000</small>
+        </div>
+        <div class="CD">
+          <input placeholder="Count" id="count" type="number" />
+          <input placeholder="category" id="category" type="text" />
+          <button class="Cbtn" id="Cbtn">Create</button>
+        </div>
+      </div>
+      <hr />
+      <div class="ruds-box">
+        <div class="searchBox" id="searchBox">
+          <input
+            type="text"
+            id="searchInp"
+            class="searchInp"
+            placeholder="Search By Name"
+            onkeyup="SearchData(this.value)"
+            />
+            <div class="SearchByBox">
+              <button onclick="getsearchM(this.id)" id="SearchTitle">Search By Name</button>
+              <button onclick="getsearchM(this.id)" id="SearchCategory">Search By Category</button>
+            </div>
+          </div>
+          <button class="hide Delbtn" id="DelBtn"></button>
+        </div>
+      <table>
+        <tr>
+          <th>id</th>
+          <th>name</th>
+          <th>price</th>
+          <th>tax</th>
+          <th>ads</th>
+          <th>discount</th>
+          <th>total</th>
+          <th>category</th>
+          <th>update</th>
+          <th>delete</th>
+        </tr>
+        <tbody id="tbody"></tbody>
+      </table>
+    </div>
+    <script src="main.js"></script>
+  </body>
+</html>
